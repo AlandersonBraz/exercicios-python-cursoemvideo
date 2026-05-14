@@ -1,0 +1,11 @@
+p1 = input('Digite algo que queira identificar: ')
+print ('O tipo primitivo deste valor é', (type(p1)))
+print ('É um número?','Sim.' if p1.isnumeric() else 'Não.' )
+print ('É alfabético?', 'Sim.' if p1.isalpha() else 'Não.' )
+print ('É alfanumérico?', 'Sim.' if p1.isalnum() else 'Não.' )
+print ('Só tem espaços?', 'Sim.' if p1.isspace() else 'Não.' )
+print ('Só tem letras maiúsculas?', 'Sim.' if p1.isupper() else 'Não.' )
+print ('Só tem letras minúsculas?', 'Sim.' if p1.islower() else 'Não.' )
+print('Tem pelo menos uma letra maiúscula?', 'Sim.' if p1.istitle() else 'Não.' )
+
+input()

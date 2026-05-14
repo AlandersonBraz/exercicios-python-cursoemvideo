@@ -1,0 +1,14 @@
+# Pastas de configuração da IDE PyCharm
+.idea/
+
+# Ambiente Virtual (onde o Python fica instalado localmente)
+.venv/
+venv/
+
+# Arquivos temporários que o Python cria ao rodar o código
+**/__pycache__/
+*.pyc
+
+# Arquivos de sistema do Windows
+Thumbs.db
+desktop.ini
