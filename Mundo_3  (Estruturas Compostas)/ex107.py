@@ -26,4 +26,4 @@ def metade(preco):
 p = float(input('Digite o preço: R$'))
 print(f'A metade de {p} é R${metade(p)}')                    #R$moeda.metade(p)}')
 print(f'O dobro de R${p} é R${dobro(p)}')                    #R${moeda.dobro(p)}')
-print(f'Aumentando 10%, temos R${aumentar(p, 10)}')     #R${moeda.aumentar(p, 10)}')
+print(f'Aumentando 10%, temos R${aumentar(p, 10)}')          #R${moeda.aumentar(p, 10)}')
