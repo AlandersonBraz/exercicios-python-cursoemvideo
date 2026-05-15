@@ -1,0 +1,5 @@
+Kick Buttowski;10
+Homer Simpson;40
+Bob Esponja;20
+Perna-longa;85
+Pantera Cor-de-Rosa;63
